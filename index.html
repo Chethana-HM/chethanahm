@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoPool - E-Waste Pooling Network</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top" class="hidden">
+  <div class="brand">♻ EcoPool <span class="tag">CV-P03-009</span></div>
+  <div class="who"><span id="whoami"></span><button id="logout" class="ghost">Log out</button></div>
+</header>
+
+<main id="app"></main>
+<div id="modal" class="modal hidden"><div class="modal-body"><button class="close ghost" onclick="closeModal()">✕</button><div id="modal-content"></div></div></div>
+<div id="toast" class="toast hidden"></div>
+<footer>Demo prototype · simulated payouts only · no hazardous handling, real payments or regulatory certificates.</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

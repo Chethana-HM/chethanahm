@@ -1,0 +1,8 @@
+{
+  "name": "ecopool",
+  "version": "1.0.0",
+  "description": "EcoPool - E-Waste Collection Pooling & Recycling Network (CV-P03-009 prototype)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
